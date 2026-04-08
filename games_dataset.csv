@@ -1,0 +1,201 @@
+name,author,artwork_url,game_code,license,likes,description,comments
+Pico Quest 1,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_1.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,80,A classic adventure game version 1 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 2,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_2.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,184,A classic adventure game version 2 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 3,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_3.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,84,A classic adventure game version 3 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 4,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_4.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,295,A classic adventure game version 4 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 5,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_5.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,115,A classic adventure game version 5 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 6,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_6.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,424,A classic adventure game version 6 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 7,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_7.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,382,A classic adventure game version 7 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 8,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_8.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,260,A classic adventure game version 8 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 9,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_9.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,99,A classic adventure game version 9 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 10,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_10.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,108,A classic adventure game version 10 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 11,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_11.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,286,A classic adventure game version 11 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 12,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_12.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,61,A classic adventure game version 12 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 13,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_13.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,315,A classic adventure game version 13 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 14,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_14.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,342,A classic adventure game version 14 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 15,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_15.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,215,A classic adventure game version 15 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 16,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_16.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,389,A classic adventure game version 16 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 17,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_17.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,334,A classic adventure game version 17 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 18,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_18.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,314,A classic adventure game version 18 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 19,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_19.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,488,A classic adventure game version 19 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 20,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_20.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,139,A classic adventure game version 20 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 21,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_21.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,255,A classic adventure game version 21 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 22,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_22.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,469,A classic adventure game version 22 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 23,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_23.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,98,A classic adventure game version 23 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 24,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_24.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,273,A classic adventure game version 24 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 25,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_25.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,486,A classic adventure game version 25 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 26,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_26.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,390,A classic adventure game version 26 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 27,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_27.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,348,A classic adventure game version 27 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 28,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_28.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,383,A classic adventure game version 28 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 29,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_29.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,36,A classic adventure game version 29 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 30,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_30.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,69,A classic adventure game version 30 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 31,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_31.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,232,A classic adventure game version 31 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 32,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_32.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,22,A classic adventure game version 32 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 33,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_33.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,58,A classic adventure game version 33 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 34,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_34.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,310,A classic adventure game version 34 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 35,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_35.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,380,A classic adventure game version 35 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 36,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_36.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,394,A classic adventure game version 36 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 37,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_37.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,70,A classic adventure game version 37 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 38,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_38.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,51,A classic adventure game version 38 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 39,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_39.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,351,A classic adventure game version 39 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 40,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_40.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,330,A classic adventure game version 40 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 41,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_41.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,344,A classic adventure game version 41 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 42,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_42.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,401,A classic adventure game version 42 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 43,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_43.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,308,A classic adventure game version 43 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 44,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_44.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,138,A classic adventure game version 44 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 45,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_45.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,383,A classic adventure game version 45 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 46,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_46.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,30,A classic adventure game version 46 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 47,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_47.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,184,A classic adventure game version 47 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 48,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_48.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,189,A classic adventure game version 48 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 49,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_49.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,240,A classic adventure game version 49 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 50,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_50.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,66,A classic adventure game version 50 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 51,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_51.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,427,A classic adventure game version 51 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 52,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_52.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,18,A classic adventure game version 52 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 53,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_53.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,439,A classic adventure game version 53 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 54,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_54.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,236,A classic adventure game version 54 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 55,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_55.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,241,A classic adventure game version 55 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 56,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_56.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,182,A classic adventure game version 56 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 57,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_57.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,478,A classic adventure game version 57 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 58,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_58.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,462,A classic adventure game version 58 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 59,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_59.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,293,A classic adventure game version 59 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 60,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_60.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,447,A classic adventure game version 60 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 61,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_61.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,328,A classic adventure game version 61 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 62,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_62.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,426,A classic adventure game version 62 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 63,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_63.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,433,A classic adventure game version 63 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 64,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_64.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,178,A classic adventure game version 64 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 65,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_65.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,437,A classic adventure game version 65 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 66,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_66.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,143,A classic adventure game version 66 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 67,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_67.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,83,A classic adventure game version 67 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 68,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_68.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,63,A classic adventure game version 68 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 69,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_69.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,11,A classic adventure game version 69 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 70,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_70.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,426,A classic adventure game version 70 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 71,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_71.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,174,A classic adventure game version 71 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 72,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_72.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,477,A classic adventure game version 72 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 73,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_73.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,105,A classic adventure game version 73 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 74,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_74.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,77,A classic adventure game version 74 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 75,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_75.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,325,A classic adventure game version 75 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 76,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_76.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,267,A classic adventure game version 76 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 77,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_77.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,390,A classic adventure game version 77 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 78,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_78.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,365,A classic adventure game version 78 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 79,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_79.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,24,A classic adventure game version 79 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 80,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_80.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,36,A classic adventure game version 80 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 81,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_81.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,313,A classic adventure game version 81 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 82,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_82.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,315,A classic adventure game version 82 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 83,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_83.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,139,A classic adventure game version 83 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 84,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_84.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,425,A classic adventure game version 84 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 85,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_85.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,267,A classic adventure game version 85 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 86,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_86.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,216,A classic adventure game version 86 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 87,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_87.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,44,A classic adventure game version 87 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 88,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_88.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",None,468,A classic adventure game version 88 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 89,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_89.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",CC BY-NC-SA 4.0,422,A classic adventure game version 89 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 90,Pico8_Master,https://www.lexaloffle.com/bbs/cdata/cart/pico_90.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,150,A classic adventure game version 90 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 91,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_91.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,183,A classic adventure game version 91 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 92,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_92.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,398,A classic adventure game version 92 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 93,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_93.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",GPL v3,473,A classic adventure game version 93 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 94,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_94.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,16,A classic adventure game version 94 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 95,Gruber,https://www.lexaloffle.com/bbs/cdata/cart/pico_95.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,112,A classic adventure game version 95 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 96,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_96.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,196,A classic adventure game version 96 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 97,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_97.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,310,A classic adventure game version 97 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 98,Krystman,https://www.lexaloffle.com/bbs/cdata/cart/pico_98.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,299,A classic adventure game version 98 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 99,LazyDevs,https://www.lexaloffle.com/bbs/cdata/cart/pico_99.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,111,A classic adventure game version 99 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
+Pico Quest 100,Zep,https://www.lexaloffle.com/bbs/cdata/cart/pico_100.png,"function _init() x=64 y=64 end
+function _update() if btn(0) then x-=1 end end",MIT,151,A classic adventure game version 100 for Pico-8 fantasy console.,Epic game!;Great palette;Hard but fun;Nice music;Best cart ever!
